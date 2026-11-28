@@ -15,8 +15,12 @@ export const metadata: Metadata = {
     statusBarStyle: "black-translucent",
   },
   icons: {
-    icon: "/icons/icon-192.png",
-    apple: "/icons/icon-192.png",
+    icon: [
+      { url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/icons/motqin-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/motqin-icon.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/icons/motqin-apple-180.png", sizes: "180x180", type: "image/png" }],
   },
 };
 
