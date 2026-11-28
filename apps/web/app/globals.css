@@ -140,7 +140,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-of
 /* Header */
 .nq-header{display:flex;align-items:center;gap:28px;padding:18px 6%;flex-wrap:wrap}
 .nq-logo{display:flex;align-items:center;gap:8px;font-size:26px;font-weight:800;color:var(--nq-navy)}
-.nq-logo-mark{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:var(--nq-navy);font-size:20px}
+.nq-logo-mark{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;overflow:hidden;flex:0 0 auto}
+.nq-logo-mark img{width:100%;height:100%;display:block;object-fit:contain}
 .nq-navwrap{flex:1}
 .nq-burger{display:none;list-style:none;cursor:pointer;font-size:22px;color:var(--nq-navy);border:1px solid var(--nq-blue-2);border-radius:10px;padding:4px 12px;background:#fff;width:max-content}
 .nq-burger::-webkit-details-marker{display:none}
@@ -314,7 +315,8 @@ body:has(.nqd){background:#eef3f9}
 .nqd-loading{padding:80px 24px;text-align:center;font-weight:700;color:var(--text)}
 .nqd-side{width:236px;flex-shrink:0;background:#16324f;color:#dbe7f3;padding:22px 14px;position:sticky;top:0;height:100vh;overflow-y:auto}
 .nqd-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:20px;text-decoration:none;padding:4px 10px 18px;border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:14px}
-.nqd-logo-badge{background:#0f2740;border-radius:10px;padding:4px 8px;font-size:16px}
+.nqd-logo-badge{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;overflow:hidden;background:#f5faff;flex:0 0 auto}
+.nqd-logo-badge img{width:100%;height:100%;display:block;object-fit:contain}
 .nqd-nav{display:flex;flex-direction:column;gap:4px}
 .nqd-nav a{color:#c8d8ea;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;font-size:15px;transition:background .15s,color .15s}
 .nqd-nav a:hover{background:rgba(255,255,255,.08);color:#fff}

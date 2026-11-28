@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { getBrowserClient } from "../lib/supabase-browser";
 import NotificationBell from "../components/NotificationBell";
+import LogoMark from "../components/LogoMark";
 
 type Stats = {
   students: number;
@@ -224,7 +225,7 @@ export default function TeacherHome() {
 
       <aside className={`nqd-side${menuOpen ? " open" : ""}`}>
         <a href="/" className="nqd-logo">
-          <span className="nqd-logo-badge">🎓</span> متقن
+          <LogoMark className="nqd-logo-badge" /> متقن
         </a>
         <nav className="nqd-nav">
           <a href="/teacher" className="active">

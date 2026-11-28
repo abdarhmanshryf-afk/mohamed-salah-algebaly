@@ -2,6 +2,7 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { createServerClient } from "@supabase/ssr";
 import Faq from "./components/Faq";
+import LogoMark from "./components/LogoMark";
 import UserMenu from "./components/UserMenu";
 import { WHATSAPP_NUMBER } from "./config";
 
@@ -90,7 +91,7 @@ export default async function Home() {
     <main className="nq">
       <header className="nq-header">
         <a className="nq-logo" href="/" aria-label="متقن — الرئيسية">
-          <span className="nq-logo-mark" aria-hidden="true">🎓</span>
+          <LogoMark />
           <span>متقن</span>
         </a>
         <nav className="nq-links nq-links-desktop">

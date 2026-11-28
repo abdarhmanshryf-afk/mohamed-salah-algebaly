@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { getBrowserClient } from "../lib/supabase-browser";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import NotificationBell from "../components/NotificationBell";
+import LogoMark from "../components/LogoMark";
 
 type Course = {
   id: string;
@@ -321,7 +322,7 @@ export default function Courses() {
 
       <aside className={`nqd-side${menuOpen ? " open" : ""}`}>
         <a href="/" className="nqd-logo">
-          <span className="nqd-logo-badge">🎓</span> متقن
+          <LogoMark className="nqd-logo-badge" /> متقن
         </a>
         <nav className="nqd-nav">
           <a href="/">الرئيسية</a>

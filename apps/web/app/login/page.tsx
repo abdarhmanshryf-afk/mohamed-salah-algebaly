@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { getBrowserClient } from "../lib/supabase-browser";
 import PasswordInput from "../components/PasswordInput";
+import LogoMark from "../components/LogoMark";
 
 type AccountType = "student" | "teacher";
 
@@ -144,7 +145,7 @@ export default function Login() {
         <div className="nql-shell">
           <aside className="nql-brand">
             <a className="nq-logo" href="/" aria-label="متقن — الرئيسية">
-              <span className="nq-logo-mark" aria-hidden="true">🎓</span>
+              <LogoMark />
               <span>متقن</span>
             </a>
             <h2>رحلتك نحو التميز<br />تبدأ من هنا..</h2>
@@ -166,7 +167,7 @@ export default function Login() {
         <div className="nql-shell">
           <aside className="nql-brand">
             <a className="nq-logo" href="/" aria-label="متقن — الرئيسية">
-              <span className="nq-logo-mark" aria-hidden="true">🎓</span>
+              <LogoMark />
               <span>متقن</span>
             </a>
             <h2>رحلتك نحو التميز<br />تبدأ من هنا..</h2>
@@ -197,7 +198,7 @@ export default function Login() {
       <div className="nql-shell">
         <aside className="nql-brand">
           <a className="nq-logo" href="/" aria-label="متقن — الرئيسية">
-            <span className="nq-logo-mark" aria-hidden="true">🎓</span>
+            <LogoMark />
             <span>متقن</span>
           </a>
           <h2>رحلتك نحو التميز<br />تبدأ من هنا..</h2>
