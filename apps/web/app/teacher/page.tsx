@@ -209,7 +209,7 @@ export default function TeacherHome() {
           ☰
         </button>
         <a href="/" className="nqd-toplogo">
-          متقن
+          <LogoMark className="nqd-toplogo-mark" /> متقن
         </a>
         <span className="nqd-topspacer" />
         <NotificationBell inline />
